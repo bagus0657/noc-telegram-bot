@@ -1,0 +1,8 @@
+﻿.env
+perangkat.json
+__pycache__/
+*.pyc
+*.log
+.vscode/
+.idea/
+.DS_Store
